@@ -73,7 +73,9 @@ _Note: In .gitignore we call also add folders_
 # GITHUB: 
 
 * Create a repository.
-* Follow the steps there. 
+* Follow the steps here (_image below_). 
+![image](https://user-images.githubusercontent.com/72071709/232226031-04ef4b51-0710-4169-afc8-63c6a67beb0e.png)
+
 * Always when you have a modification in the local, if you want to be in the remote you have to use:
 
 `git push`
